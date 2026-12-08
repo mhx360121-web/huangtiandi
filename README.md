@@ -1,8 +1,8 @@
-# pocket-pitch-clash
+# huangtiandi
 
 [![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
-[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/mhx360121-web/pocket-pitch-clash/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
-[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/mhx360121-web/pocket-pitch-clash/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/mhx360121-web/huangtiandi/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/mhx360121-web/huangtiandi/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 
 Pocket Pitch Clash is a fast 5v5 mini soccer game in a single self-contained HTML file: you control the blue team against a CPU red team in a two-minute match, with dribbling, passing, shooting, tackling, AI teammates and opponents, a goalkeeper, kickoffs, goal celebrations, a live scoreboard and clock, and a full-time result screen. It runs completely offline in a desktop browser — no build step, no dependencies, no network.
 
